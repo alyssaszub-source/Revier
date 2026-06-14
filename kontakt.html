@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt — Kostenloses Angebot anfragen | Revier</title>
+<meta name="description" content="Fordere dein kostenloses, unverbindliches Angebot an. Kurzes Erstgespräch, klares Festangebot, in 7 Tagen online. Jetzt Kontakt aufnehmen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="logo"><svg class="logo-mark" viewBox="0 0 26 26" fill="none"><path d="M13 1L24 7v12L13 25 2 19V7L13 1z" stroke="#1B3A2F" stroke-width="2" stroke-linejoin="round"/><circle cx="13" cy="13" r="3.5" fill="#D98A3D"/></svg> Revier</a>
+    <nav class="nav-links">
+      <a href="leistungen.html">Leistungen</a>
+      <a href="branchen.html">Branchen</a>
+      <a href="referenzen.html">Referenzen</a>
+      <a href="ueber-uns.html">Über uns</a>
+      <a href="kontakt.html" class="active">Kontakt</a>
+      <a href="kontakt.html" class="nav-cta">Angebot anfragen</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Menü"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--amber)">Kontakt</span>
+    <h1>Hol dir dein kostenloses Angebot</h1>
+    <p>Erzähl uns kurz von deinem Betrieb. Du bekommst ein klares, unverbindliches Festangebot — ohne Verpflichtung, ohne Verkaufsdruck.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="max-width:980px;">
+    <div class="grid grid-2" style="gap:48px; align-items:start;">
+      <!-- Formular -->
+      <div class="card reveal" style="padding:36px;">
+        <h3 style="margin-bottom:8px;">Anfrage senden</h3>
+        <p style="font-size:0.95rem; margin-bottom:24px;">Wir melden uns innerhalb von 24 Stunden bei dir.</p>
+        <form data-demo>
+          <div class="form-grid">
+            <div class="form-field"><label for="name">Name *</label><input id="name" type="text" required placeholder="Max Mustermann"></div>
+            <div class="form-field"><label for="betrieb">Betrieb</label><input id="betrieb" type="text" placeholder="Mustermann GmbH"></div>
+            <div class="form-field"><label for="email">E-Mail *</label><input id="email" type="email" required placeholder="max@betrieb.de"></div>
+            <div class="form-field"><label for="tel">Telefon</label><input id="tel" type="tel" placeholder="0151 23456789"></div>
+            <div class="form-field full"><label for="branche">Branche</label><select id="branche"><option value="">Bitte wählen…</option><option>Elektriker</option><option>Dachdecker</option><option>Reinigungsfirma</option><option>Gartenbauer</option><option>Maler</option><option>Klempner</option><option>Handwerker (sonstige)</option><option>KFZ-Werkstatt</option><option>Physiotherapeut</option><option>Zahnarzt</option><option>Andere</option></select></div>
+            <div class="form-field full"><label for="msg">Worum geht's? *</label><textarea id="msg" required placeholder="Neue Website, Relaunch, mehr Anfragen … erzähl uns kurz, wo du stehst."></textarea></div>
+            <div class="form-field full">
+              <label style="display:flex; gap:10px; align-items:flex-start; font-weight:400; font-size:0.88rem; color:var(--ink-soft);"><input type="checkbox" required style="margin-top:4px; width:auto;"> Ich habe die <a href="datenschutz.html" style="color:var(--amber-deep);">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Daten zur Bearbeitung der Anfrage einverstanden. *</label>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center; margin-top:20px;">Kostenloses Angebot anfragen →</button>
+          <p class="form-note" style="text-align:center;">* Pflichtfelder · Keine Kosten, keine Verpflichtung</p>
+        </form>
+      </div>
+      <!-- Kontaktinfos -->
+      <div class="reveal">
+        <h3 style="margin-bottom:20px;">Lieber direkt sprechen?</h3>
+        <ul class="checklist" style="margin-bottom:32px;">
+          <li>Kostenloses Erstgespräch, ganz unverbindlich</li>
+          <li>Festangebot vorab — du weißt immer, was es kostet</li>
+          <li>Antwort innerhalb von 24 Stunden</li>
+          <li>Persönlicher Ansprechpartner, keine Hotline</li>
+        </ul>
+        <div style="background:var(--bone-dim); border-radius:var(--r); padding:26px;">
+          <p style="font-family:var(--font-display); font-weight:600; color:var(--ink); margin-bottom:14px;">Direkt erreichbar</p>
+          <p style="margin-bottom:8px;"><strong style="color:var(--ink);">E-Mail:</strong> hallo@revier-web.de</p>
+          <p style="margin-bottom:8px;"><strong style="color:var(--ink);">Telefon:</strong> 0XXX – XXXXXXX</p>
+          <p style="margin-bottom:0;"><strong style="color:var(--ink);">Erreichbarkeit:</strong> Mo–Fr, 9–18 Uhr</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div><div class="logo"><svg class="logo-mark" viewBox="0 0 26 26" fill="none"><path d="M13 1L24 7v12L13 25 2 19V7L13 1z" stroke="#F4F1E9" stroke-width="2" stroke-linejoin="round"/><circle cx="13" cy="13" r="3.5" fill="#D98A3D"/></svg> Revier</div><p class="footer-about">Websites für Handwerker und lokale Dienstleister, die gefunden werden und Anfragen bringen.</p></div>
+      <div class="footer-col"><h4>Leistungen</h4><a href="leistungen.html">Webdesign</a><a href="leistungen.html">Local SEO</a><a href="leistungen.html">Relaunch</a><a href="leistungen.html">Hosting</a></div>
+      <div class="footer-col"><h4>Branchen</h4><a href="branchen.html">Elektriker</a><a href="branchen.html">Dachdecker</a><a href="branchen.html">Maler</a><a href="branchen.html">Alle Branchen</a></div>
+      <div class="footer-col"><h4>Unternehmen</h4><a href="ueber-uns.html">Über uns</a><a href="referenzen.html">Referenzen</a><a href="kontakt.html">Kontakt</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Revier. Alle Rechte vorbehalten.</span><span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></span></div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
